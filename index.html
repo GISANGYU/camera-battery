@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>카메라/소모품 재고 조사표</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, 'Pretendard', 'Noto Sans KR',
+          Arial, sans-serif;
+        line-height: 1.5;
+        padding: 24px;
+      }
+      h1 {
+        font-size: 18px;
+        margin: 0 0 12px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        font-size: 14px;
+        vertical-align: middle;
+      }
+      th {
+        background: #f6f6f6;
+        text-align: left;
+      }
+      .num {
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 3px 10px;
+        border-radius: 999px;
+        font-size: 12px;
+        border: 1px solid #ddd;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+
+      /* 수요 */
+      .badge.h {
+        background: #ffe5e5;
+        color: #d80000;
+        border-color: #d80000;
+      }
+      .badge.m {
+        background: #fff4e5;
+        color: #d87f00;
+        border-color: #d87f00;
+      }
+      .badge.l {
+        background: #f0f5ff;
+        color: #0047d8;
+        border-color: #0047d8;
+      }
+      .badge.n {
+        background: #f6f6f6;
+        color: #888;
+        border-color: #888;
+      }
+
+      /* 구매 링크 */
+      .badge.buy {
+        font-weight: 600;
+      }
+      .badge.coupang {
+        background: #fff;
+        color: #e4002b;
+        border-color: #e4002b;
+      }
+      .badge.coupang:hover {
+        background-color: #ffe3e8;
+      }
+      .badge.naver {
+        background: #fff;
+        color: #03c75a;
+        border-color: #03c75a;
+      }
+
+      .note {
+        margin-top: 14px;
+        padding: 12px;
+        border: 1px dashed #bbb;
+        background: #fcfcfc;
+      }
+      .muted {
+        color: #666;
+        font-size: 13px;
+      }
+      ul {
+        margin: 8px 0 0 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>학과 카메라/배터리/충전기 재고 현황</h1>
+
+    <table>
+      <thead>
+        <tr>
+          <th>카메라 모델</th>
+          <th>배터리 규격</th>
+          <th class="num">카메라(대)</th>
+          <th class="num">배터리(개)</th>
+          <th class="num">충전기(개)</th>
+          <th class="num">카메라 대비 배터리</th>
+          <th>학생 수요</th>
+          <th>정품 구매</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Canon EOS 200D</td>
+          <td>LP-E17</td>
+          <td class="num">3</td>
+          <td class="num">3</td>
+          <td class="num">3</td>
+          <td class="num">1.0</td>
+          <td><span class="badge m">중</span></td>
+          <td>
+            <a
+              href="https://www.coupang.com/vp/products/6445825422?itemId=24319522464&vendorItemId=91623647651&sourceType=srp_product_ads&clickEventId=a7d07a90-ef77-11f0-b30a-2e7a544c819a&korePlacement=15&koreSubPlacement=1&clickEventId=a7d07a90-ef77-11f0-b30a-2e7a544c819a&korePlacement=15&koreSubPlacement=1"
+              target="_blank"
+              class="badge buy coupang"
+              >쿠팡</a
+            >
+          </td>
+        </tr>
+
+        <tr>
+          <td>Canon EOS 700D</td>
+          <td>LP-E8</td>
+          <td class="num">1</td>
+          <td class="num">1</td>
+          <td class="num">1</td>
+          <td class="num">1.0</td>
+          <td><span class="badge h">상</span></td>
+          <td>
+            <a
+              href="https://www.coupang.com/vp/products/7716385098?itemId=25653719705&vendorItemId=92643533203&q=LP-E8+%EC%A0%95%ED%92%88&searchId=1f2790a68001187&sourceType=search&itemsCount=36&searchRank=0&rank=0&traceId=mkaq4ccc"
+              target="_blank"
+              class="badge buy coupang"
+              >쿠팡</a
+            >
+          </td>
+        </tr>
+
+        <tr>
+          <td>Canon EOS 750D</td>
+          <td>LP-E17</td>
+          <td class="num">2</td>
+          <td class="num">3</td>
+          <td class="num">2</td>
+          <td class="num">1.5</td>
+          <td><span class="badge h">상</span></td>
+          <td>
+            <a
+              href="https://www.coupang.com/vp/products/6445825422?itemId=24319522464&vendorItemId=91623647651&sourceType=srp_product_ads&clickEventId=a7d07a90-ef77-11f0-b30a-2e7a544c819a&korePlacement=15&koreSubPlacement=1&clickEventId=a7d07a90-ef77-11f0-b30a-2e7a544c819a&korePlacement=15&koreSubPlacement=1"
+              target="_blank"
+              class="badge buy coupang"
+              >쿠팡</a
+            >
+          </td>
+        </tr>
+
+        <tr>
+          <td>Sony A6600</td>
+          <td>NP-FZ100</td>
+          <td class="num">1</td>
+          <td class="num">1</td>
+          <td class="num">1</td>
+          <td class="num">1.0</td>
+          <td><span class="badge m">중</span></td>
+          <td>
+            <a
+              href="https://www.coupang.com/vp/products/7786496233?itemId=21055990786&vendorItemId=89116044097&q=NP-FZ100%20%EC%A0%95%ED%92%88&searchId=9f94808a10718368&sourceType=search&itemsCount=36&searchRank=1&rank=1&traceId=mkaqa9fz"
+              target="_blank"
+              class="badge buy coupang"
+              >쿠팡</a
+            >
+          </td>
+        </tr>
+
+        <tr>
+          <td>Sony A7c</td>
+          <td>NP-FZ100</td>
+          <td class="num">2</td>
+          <td class="num">1</td>
+          <td class="num">1</td>
+          <td class="num">0.5</td>
+          <td><span class="badge h">상</span></td>
+          <td>
+            <a
+              href="https://www.coupang.com/vp/products/7786496233?itemId=21055990786&vendorItemId=89116044097&q=NP-FZ100%20%EC%A0%95%ED%92%88&searchId=9f94808a10718368&sourceType=search&itemsCount=36&searchRank=1&rank=1&traceId=mkaqa9fz"
+              target="_blank"
+              class="badge buy coupang"
+              >쿠팡</a
+            >
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="note">
+      <div class="muted">
+        ※ 운영 기준 예시: <strong>카메라 1대당 배터리 최소 2개</strong>,
+        <strong>충전기 1개</strong> (동시대여/장시간 촬영 기준)
+      </div>
+      <p style="margin: 10px 0 6px"><strong>추가 구매 요약</strong></p>
+      <ul>
+        <li>
+          <strong>A7c(수요 상)</strong>는 2대 대비 NP-FZ100 배터리가 1개로
+          <strong>가장 운영 리스크가 큼</strong> →
+          <strong>NP-FZ100 배터리 7개</strong> +
+          <strong>충전기 1개</strong> 추가 구매 요함
+          <span class="muted">(A7c 2대 + A6600 1대 공용 운영 세트 기준)</span>
+        </li>
+        <li>
+          <strong>Canon 750D/200D(수요 상/중)</strong>는 LP-E17 라인 전체(총
+          5대) 배터리 여유가 부족 → <strong>LP-E17 배터리 4개</strong> 추가 구매
+          요함
+        </li>
+        <li>
+          <strong>Canon 700D(수요 상)</strong>는 LP-E8 배터리 1개로 여유 없음 →
+          <strong>LP-E8 배터리 2개</strong> 추가 구매 요함
+        </li>
+      </ul>
+    </div>
+  </body>
+</html>
